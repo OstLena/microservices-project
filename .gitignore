@@ -1,0 +1,9 @@
+.idea/
+*.iml
+.vscode/
+.settings/
+target/
+HELP.md
+.DS_Store
+AGENTS.md
+CLAUDE.md
